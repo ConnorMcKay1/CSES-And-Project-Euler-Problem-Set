@@ -2,7 +2,7 @@
 # 12/6/26
 
 
-print("hellow")
+print("Intersection Points File")
 
 '''
 CSES Problem Set:
@@ -67,10 +67,11 @@ import matplotlib.pyplot as plt
 
 # [GENERATE_SEGMENTS]
 def generate_segments():
+    print("ENTERING: generate_segments")
     
     # n = # of line segments (user input)
     print("Enter the number of random line segments:" )
-    n = int(input())
+    n_display = n = int(input())
     print(f'{n} line segments have been created')
 
     # range of horizontal/vertical line's end points
@@ -98,12 +99,12 @@ def generate_segments():
             # make the horizontal line
             hor_line = [random_value_1, random_value_match, random_value_2, random_value_match]
             line_segments.append(hor_line)
-            print(f"Horizontal: {hor_line}")
+            print(f"{n}) Horizontal: {hor_line}")
         else:
             # make the horizontal line
             ver_line = [random_value_match, random_value_1, random_value_match, random_value_2]
             line_segments.append(ver_line)
-            print(f"Vertical: {ver_line}")
+            print(f"{n} Vertical: {ver_line}")
             
         n = n - 1
 
@@ -112,23 +113,29 @@ def generate_segments():
     
     line_segments = np.array(line_segments) # converting to np.array for easy analysis/manipulation
     
-    return line_segments
+    return line_segments, n_display
 
 
 # [GRAPH_SEGMENTTS]
-def graph_segments(line_segments):
+def graph_segments(line_segments, n_display):
     print(f"\n ENTERING: line_segments")
     #print(line_segments)
     
+    
+    
     x1, y1, x2, y2 = np.array(line_segments).T
     
-    plt.axhline(0, color='red', linewidth=1, alpha=0.6, zorder=0)   
-    plt.axvline(0, color='green', linewidth=1, alpha=0.6, zorder=0)
+    plt.title(f'Number of line segments: {n_display}')
+    
+    plt.axhline(0, color='red', linewidth=2, alpha=0.7, zorder=0)   
+    plt.axvline(0, color='green', linewidth=2, alpha=0.7, zorder=0)
 
     plt.scatter(x1, y1, color='blue', label='Start (x1, y1)', zorder=2)
     plt.scatter(x2, y2, color='red', label='End (x2, y2)', zorder=2)
 
     plt.plot([x1, x2], [y1, y2], color='black', zorder=1)
+
+    
 
     plt.legend()
     plt.grid(True)
@@ -137,8 +144,8 @@ def graph_segments(line_segments):
 
 
 
-line_segments = generate_segments()
-graph_segments(line_segments)
+line_segments, n_display = generate_segments()
+graph_segments(line_segments, n_display)
 
 
 
