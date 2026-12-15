@@ -26,8 +26,6 @@
       <br>
       <img src="images/terminal(1).png" height="300" width="600">
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="images/linefield(2).png" height="300" width="600">
       <br>
