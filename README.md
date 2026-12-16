@@ -4,11 +4,11 @@
 <table>
   <tr>
     <td align="center">
-      <img src="images/linefield(1).png" height="300" width="600">
-      <img src="images/linefield(2).png" height="300" width="600">
+      <img src="images/linefield(1).png" height="300" width="300">
+      <img src="images/linefield(2).png" height="300" width="300">
       <br>
-      <img src="images/linefield(3).png" height="300" width="600">
-      <img src="images/linefield(4).png" height="300" width="600">
+      <img src="images/linefield(3).png" height="300" width="300">
+      <img src="images/linefield(4).png" height="300" width="300">
     </td>
   </tr>
 </table>
