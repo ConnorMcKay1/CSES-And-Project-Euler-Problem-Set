@@ -4,12 +4,10 @@
 <table>
   <tr>
     <td align="center">
+      <img src="images/linefield(1).png" height="300" width="600">
       <img src="images/linefield(2).png" height="300" width="600">
-    </td>
-    <td align="center">
+      <br>
       <img src="images/linefield(3).png" height="300" width="600">
-    </td>
-    <td align="center">
       <img src="images/linefield(4).png" height="300" width="600">
     </td>
   </tr>
