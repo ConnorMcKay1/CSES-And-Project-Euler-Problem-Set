@@ -104,7 +104,7 @@ def generate_segments():
             # make the horizontal line
             ver_line = [random_value_match, random_value_1, random_value_match, random_value_2]
             line_segments.append(ver_line)
-            print(f"{n} Vertical: {ver_line}")
+            print(f"{n}) Vertical: {ver_line}")
             
         n = n - 1
 
@@ -121,8 +121,6 @@ def graph_segments(line_segments, n_display):
     print(f"\n ENTERING: line_segments")
     #print(line_segments)
     
-    
-    
     x1, y1, x2, y2 = np.array(line_segments).T
     
     plt.title(f'Number of line segments: {n_display}')
@@ -134,8 +132,6 @@ def graph_segments(line_segments, n_display):
     plt.scatter(x2, y2, color='red', label='End (x2, y2)', zorder=2)
 
     plt.plot([x1, x2], [y1, y2], color='black', zorder=1)
-
-    
 
     plt.legend()
     plt.grid(True)
