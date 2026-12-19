@@ -59,7 +59,6 @@ Output:
 import numpy as np
 import matplotlib.pyplot as plt
 
-
 # 1 <= n <= 10^5
 # -10^6 <= x_1 <= x_2 <= 10^6   this means that -10^6 --> 10^6 is the range for the Start & End
 # -10^6 <= y_1 <= y_2 <= 10^6
@@ -75,8 +74,8 @@ def generate_segments():
     print(f'{n} line segments have been created')
 
     # range of horizontal/vertical line's end points
-    range_low = (-(10**6))
-    range_high = (10**6)
+    range_low = (-(10**2))
+    range_high = (10**2)
 
     # master list of line segments
     line_segments = []
