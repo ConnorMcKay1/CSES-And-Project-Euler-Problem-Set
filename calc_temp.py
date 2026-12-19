@@ -34,48 +34,6 @@ print("Calculation Temporary File")
 import numpy as np
 import matplotlib.pyplot as plt
 
-# 5) Vertical: [93, 34, 93, 89]
-# 4) Vertical: [-59, 96, -59, 44]   int01
-# 3) Horizontal: [-75, 58, -56, 58] int01
-# 2) Vertical: [35, -54, 35, 23]
-# 1) Vertical: [65, 4, 65, -44]
-
-test_list = []
-
-test_list.append([93, 34, 93, 89])
-test_list.append([-59, 96, -59, 44]) #int01
-test_list.append([-75, 58, -56, 58]) #int01
-test_list.append([35, -54, 35, 23])
-test_list.append([65, 4, 65, -44])
-
-def intersection_identifier(test_list):
-    print("ENTERING: intersection_identifier")
-    
-    hor_list = []
-    ver_list = []
-    
-    for segment in test_list:
-        if segment[1] == segment[3]:  # horizontal (y1 == y2)
-            hor_list.append(segment)
-        else:                         # vertical (x1 == x2), but if y1 isn't the same as y2
-            ver_list.append(segment)  # then that means that x1 must be equal to x2 (no lines where neither are ==)
-        
-        
-    print(test_list)
-    print(f"hor_list {hor_list}")
-    print(f"ver_list {ver_list}")
-    
-    #print(test_list)
-    
-    
-intersection_identifier(test_list)
-    
-    
-
-
-
-
-
 
 
 

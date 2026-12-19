@@ -74,8 +74,8 @@ def generate_segments():
     print(f'{n} line segments have been created')
 
     # range of horizontal/vertical line's end points
-    range_low = (-(10**2))
-    range_high = (10**2)
+    range_low = (-(10**6))
+    range_high = (10**6)
 
     # master list of line segments
     line_segments = []
@@ -98,12 +98,12 @@ def generate_segments():
             # make the horizontal line
             hor_line = [random_value_1, random_value_match, random_value_2, random_value_match]
             line_segments.append(hor_line)
-            print(f"{n}) Horizontal: {hor_line}")
+            #print(f"{n}) Horizontal: {hor_line}")
         else:
             # make the horizontal line
             ver_line = [random_value_match, random_value_1, random_value_match, random_value_2]
             line_segments.append(ver_line)
-            print(f"{n}) Vertical: {ver_line}")
+            #print(f"{n}) Vertical: {ver_line}")
             
         n = n - 1
 
@@ -138,9 +138,41 @@ def graph_segments(line_segments, n_display):
 
 
 
+# [IINTERSECTION_IDENTIFIER]
+def intersection_identifier(test_list):
+    print("ENTERING: intersection_identifier")
+    
+    horizontal_list = []
+    vertical_list = []
+    
+    for segment in test_list:
+        if segment[1] == segment[3]:  # horizontal (y1 == y2)
+            horizontal_list.append(segment)
+        else:                         # vertical (x1 == x2), but if y1 isn't the same as y2
+            vertical_list.append(segment)  # then that means that x1 must be equal to x2 (no lines where neither are ==)
+        
+        
+    #print(test_list)
+    #print(f"hor_list {horizontal_list}")
+    #print(f"ver_list {vertical_list}")
+    
+    intersection_count = 0  # numer of intersectoins 
+    
+    for horizontal_line in horizontal_list:
+        for vertical_line in vertical_list:
+            if min(horizontal_line[0], horizontal_line[2]) < vertical_line[0] < max(horizontal_line[0], horizontal_line[2]):
+                if min(vertical_line[1], vertical_line[3]) < horizontal_line[1] < max(vertical_line[1], vertical_line[3]):
+                    #print("Intersection Found!!!")
+                    intersection_count += 1
+
+    print(intersection_count)
+
+
 
 line_segments, n_display = generate_segments()
+intersection_identifier(line_segments)
 graph_segments(line_segments, n_display)
+
 
 
 
