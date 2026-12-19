@@ -115,29 +115,6 @@ def generate_segments():
     return line_segments, n_display
 
 
-# [GRAPH_SEGMENTTS]
-def graph_segments(line_segments, n_display):
-    print(f"\n ENTERING: line_segments")
-    #print(line_segments)
-    
-    x1, y1, x2, y2 = np.array(line_segments).T
-    
-    plt.title(f'Number of line segments: {n_display}')
-    
-    plt.axhline(0, color='red', linewidth=2, alpha=0.7, zorder=0)   
-    plt.axvline(0, color='green', linewidth=2, alpha=0.7, zorder=0)
-
-    plt.scatter(x1, y1, color='blue', label='Start (x1, y1)', zorder=2)
-    plt.scatter(x2, y2, color='red', label='End (x2, y2)', zorder=2)
-
-    plt.plot([x1, x2], [y1, y2], color='black', zorder=1)
-
-    plt.legend()
-    plt.grid(True)
-    plt.show()
-
-
-
 # [IINTERSECTION_IDENTIFIER]
 def intersection_identifier(test_list):
     print("ENTERING: intersection_identifier")
@@ -166,12 +143,40 @@ def intersection_identifier(test_list):
                     intersection_count += 1
 
     print(intersection_count)
+    return intersection_count
+
+
+
+# [GRAPH_SEGMENTTS]
+def graph_segments(line_segments, n_display, intersection_count):
+    print(f"\n ENTERING: line_segments")
+    #print(line_segments)
+    
+    x1, y1, x2, y2 = np.array(line_segments).T
+    
+    plt.title(f'Number of line segments: {n_display}   Number of intersections: {intersection_count}')
+    
+    plt.axhline(0, color='red', linewidth=2, alpha=0.7, zorder=0)   
+    plt.axvline(0, color='green', linewidth=2, alpha=0.7, zorder=0)
+
+    plt.scatter(x1, y1, color='blue', label='Start (x1, y1)', zorder=2)
+    plt.scatter(x2, y2, color='red', label='End (x2, y2)', zorder=2)
+
+    plt.plot([x1, x2], [y1, y2], color='black', zorder=1)
+
+    plt.legend()
+    plt.grid(True)
+    plt.show()
+
+
+
+
 
 
 
 line_segments, n_display = generate_segments()
-intersection_identifier(line_segments)
-graph_segments(line_segments, n_display)
+intersection_count = intersection_identifier(line_segments)
+graph_segments(line_segments, n_display, intersection_count)
 
 
 
