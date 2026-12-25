@@ -1,6 +1,14 @@
 ## Intersection Points
 12/15/2026
 
+<h3> Repository Description <h3>
+<p>
+  This repository is dedicated to solving abstract Project Euler & CSES problems. A mix of pure and applied maths with a computational twist.
+
+  Will organize latter as problems are completed.
+</p>
+  
+
 <table>
   <tr>
     <td align="center">
