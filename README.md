@@ -12,7 +12,7 @@
   <tr>
     <td align="center">
       <img src="images/intersection points/intersections(1).png" height="300" width="400">
-      <img src="images/intersections(2).png" height="300" width="400">
+      <img src="images/intersection points/intersections(2).png" height="300" width="400">
       <br>
       <img src="images/intersection points/intersections(3).png" height="300" width="400">
       <img src="images/intersection points/intersections(4).png" height="300" width="400">
