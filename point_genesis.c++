@@ -19,12 +19,26 @@ Find g(16)
 
 */
 
+// to run a c++ file (bash terminal): 
+// --> g++ -std=c++20 -Wall -Wextra point_genesis.c++ -o test
+// --> ./test
+
 
 #include <iostream>
 
+void number_printer(int random_number) {
+    std::cout << "Printing a random number:" << random_number << "\n";
+}
+
+
 int main() {
-    std::cout << "Hello, World!\n";
+    int random_number = 728319;
+
+    number_printer(random_number);
+
     return 0;
 }
+
+
 
 
