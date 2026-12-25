@@ -1,5 +1,8 @@
 # VScode Settings
 .vscode/
 
+# calc_temp is a local .py test file
+calc_temp.py
+
 # C++ executable
 test.exe
