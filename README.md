@@ -1,4 +1,4 @@
-## Intersection Points
+## CSES & Project Euler
 12/15/2026
 
 <h3> Repository Description <h3>
@@ -7,7 +7,11 @@
 
   Will organize latter as problems are completed.
 </p>
+
+
+<p>
   
+</p>
 <table>
   <tr>
     <td align="center">
@@ -20,9 +24,14 @@
   </tr>
 </table>
 
+The above is an example taken from the visualization of the CSES problem: Intersection Points.
+
+
 <br>
 <br>
 <br>
+
+Below is the numerical construction of the plots through random number generation.
 
 <table>
   <tr>
