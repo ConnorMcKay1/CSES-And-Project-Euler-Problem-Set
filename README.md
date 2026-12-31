@@ -6,14 +6,11 @@
   This repository is dedicated to solving abstract Project Euler & CSES problems. A mix of pure and applied maths with a computational twist.
 
   Will organize latter as problems are completed.
+
+  Below is a representation of what the CSES & Project Euler visulalizations will consitst of:
+
 </p>
 <hr>
-<p>
-  Below is a representation of what the CSES & Project Euler visulalizations will consitst of:
-</p>
-
-
-<p>
   
 </p>
 <table>
