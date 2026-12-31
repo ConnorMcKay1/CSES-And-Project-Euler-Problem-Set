@@ -7,6 +7,10 @@
 
   Will organize latter as problems are completed.
 </p>
+<hr>
+<p>
+  Below is a representation of what the CSES & Project Euler visulalizations will consitst of:
+</p>
 
 
 <p>
